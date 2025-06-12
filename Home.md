@@ -33,8 +33,6 @@ Ready to bring the power of Storyblok to your Magento 2 store? Follow these simp
 ## 📖 Table of Contents
 - [Installation Guide](https://github.com/windandkite/storyblok/wiki/Installation)
 - [Configuration](https://github.com/windandkite/storyblok/wiki/configuration)
-    - [API Key Setup]()
-    - [Cache Management]()
 - [Usage & Template Development]()
     - [Understanding the Custom Router]()
     - [Creating Storyblok Templates]()
