@@ -21,15 +21,15 @@ This `WindAndKite_Storyblok` module bridges your Magento 2 store with Storyblok,
 ## 🚀 Getting Started
 Ready to bring the power of Storyblok to your Magento 2 store? Follow these simple steps to get started:
 
-1. [Installation Guide](https://www.google.com/search?q=https://github.com/YourOrg/WindAndKite_Storyblok/wiki/Installation-Guide)
+1. [Installation Guide](https://github.com/windandkite/storyblok/wiki/Installation)
     - Learn how to install the WindAndKite_Storyblok module into your Magento 2 project.
-2. [Configuration](https://www.google.com/search?q=https://github.com/YourOrg/WindAndKite_Storyblok/wiki/Configuration)
+2. [Configuration]()
     - Understand how to configure your Storyblok API key and other module settings.
-3. [Usage & Template Development](https://www.google.com/search?q=https://github.com/YourOrg/WindAndKite_Storyblok/wiki/Usage-%26-Template-Development)
+3. [Usage & Template Development]()
     - Dive into how the module fetches content and, crucially, how to create your custom content templates within your Magento theme. This is where you bring your Storyblok content to life!
 
 ## 📖 Table of Contents
-- [Installation Guide]()
+- [Installation Guide](https://github.com/windandkite/storyblok/wiki/Installation)
 - [Configuration]()
     - [API Key Setup]()
     - [Cache Management]()
