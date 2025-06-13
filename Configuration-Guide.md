@@ -1,4 +1,3 @@
-# Configuration Guide: WindAndKite_Storyblok Module
 With the WindAndKite_Storyblok module successfully installed, the next crucial step is to configure it within your Magento 2 admin. This guide will walk you through all the available settings to get your Storyblok integration running smoothly.
 
 ## ⚙️ Accessing the Configuration
