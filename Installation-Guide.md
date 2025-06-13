@@ -1,5 +1,3 @@
-# Get Started: Install WindAndKite_Storyblok
-
 Ready to unlock the power of Storyblok content in your Magento 2 store? This guide will quickly get the `WindAndKite_Storyblok` module up and running.
 
 **Composer is the exclusive and supported method for installation.** This ensures all necessary dependencies are correctly managed for a seamless setup and reliable operation.
