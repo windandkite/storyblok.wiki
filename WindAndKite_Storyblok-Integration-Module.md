@@ -1,5 +1,3 @@
-# WindAndKite_Storyblok Integration Module
-
 Seamlessly integrate Storyblok content with your Magento 2 store.
 
 ---
