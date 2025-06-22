@@ -15,6 +15,7 @@ This `WindAndKite_Storyblok` module bridges your Magento 2 store with Storyblok,
 - **Effortless Storyblok API Integration:** Simply configure your Storyblok Space API key in the Magento admin.
 - **Intelligent Content Routing:** A custom router ensures Storyblok content is only served when no matching Magento URL exists, preventing conflicts and offering ultimate flexibility.
 - **Full Theme Developer Control:** No opinionated rendering! Define your own content templates within your Magento theme to perfectly match your design system. This design choice makes it fully compatible with any Magento 2 theme, including Hyvä Themes.
+- **Built-in SEO Integration**: Integration for the [Storyblok SEO App](https://www.storyblok.com/apps/seo) Built Into directly into the module.
 - **Integrated Sitemap Generation:** Automatically includes your Storyblok pages in the Magento XML sitemap for enhanced SEO. 
 - **Flexible Story Lists:** Easily display collections of Storyblok content on your Magento storefront with pagination controls.
 - **Optimized for Performance:** Built with performance in mind, ensuring fast and efficient content delivery.
@@ -38,6 +39,7 @@ Ready to bring the power of Storyblok to your Magento 2 store? Follow these simp
     - [Creating Storyblok Templates]()
     - [Accessing Storyblok Data in Templates]()
     - [Working with Storyblok's Visual Editor]()
+    - [SEO Integration]()
 - [Troubleshooting]()
 - [Contributing]()
 - [License]()
