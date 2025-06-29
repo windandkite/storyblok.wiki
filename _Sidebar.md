@@ -19,3 +19,4 @@
 ## Support
 - [Troubleshooting Guide](Troubleshooting-Guide)
 - [Contributing](Contribution-Guide)
+- [About Wind And Kite](About-Wind-And-Kite)
