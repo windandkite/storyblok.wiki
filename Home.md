@@ -16,7 +16,7 @@ This `WindAndKite_Storyblok` module bridges your Magento 2 store with Storyblok,
 - **Intelligent Content Routing:** A custom router ensures Storyblok content is only served when no matching Magento URL exists, preventing conflicts and offering ultimate flexibility.
 - **Full Theme Developer Control:** No opinionated rendering! Define your own content templates within your Magento theme to perfectly match your design system. This design choice makes it fully compatible with any Magento 2 theme, including Hyvä Themes.
 - **Built-in SEO Integration**: Integration for the [Storyblok SEO App](https://www.storyblok.com/apps/seo) Built Into directly into the module.
-- **Integrated Sitemap Generation:** Automatically includes your Storyblok pages in the Magento XML sitemap for enhanced SEO. 
+- **Integrated Sitemap Generation:** Automatically includes your Storyblok pages in the Magento XML sitemap for enhanced SEO.
 - **Flexible Story Lists:** Easily display collections of Storyblok content on your Magento storefront with pagination controls.
 - **Optimized for Performance:** Built with performance in mind, ensuring fast and efficient content delivery.
 - **Developer-Friendly:** Clear and concise configuration options, with extensibility points for advanced customization.
@@ -24,28 +24,32 @@ This `WindAndKite_Storyblok` module bridges your Magento 2 store with Storyblok,
 ## 🚀 Getting Started
 Ready to bring the power of Storyblok to your Magento 2 store? Follow these simple steps to get started:
 
-1. [Installation Guide](https://github.com/windandkite/storyblok/wiki/Installation)
+1. [Installation Guide](Installation-Guide)
     - Learn how to install the WindAndKite_Storyblok module into your Magento 2 project.
-2. [Configuration]()
+2. [Configuration](Configuration-Guide)
     - Understand how to configure your Storyblok API key and other module settings.
-3. [Usage & Template Development]()
+3. [Content Routing](Content-Routing)
     - Dive into how the module fetches content and, crucially, how to create your custom content templates within your Magento theme. This is where you bring your Storyblok content to life!
 
 ## 📖 Table of Contents
-- [Installation Guide](https://github.com/windandkite/storyblok/wiki/Installation)
-- [Configuration](https://github.com/windandkite/storyblok/wiki/configuration)
-- [Usage & Template Development]()
-    - [Understanding the Custom Router]()
-    - [Creating Storyblok Templates]()
-    - [Accessing Storyblok Data in Templates]()
-    - [Working with Storyblok's Visual Editor]()
-    - [SEO Integration]()
-- [Troubleshooting]()
-- [Contributing]()
-- [License]()
+
+### User Guides
+- [Quick Start](Quick-Start)
+- [Installation Guide](Installation-Guide)
+- [Configuration Guide](Configuration-Guide)
+- [SEO App Integration](SEO-App-Integration)
+
+### Developer Guides
+- [Content Routing](Content-Routing)
+- [Creating Custom Templates](Creating-Custom-Templates)
+- [Accessing Storyblok Data](Accessing-Storyblok-Data)
+- [Working with Visual Editor](Working-With-Storyblok-Visual_editor)
+- [Displaying Story Lists](Displaying-Story-Lists)
+
+### Support
+- [Troubleshooting Guide](Troubleshooting-Guide)
+- [Contributing](Contribution-Guide)
+- [License](https://github.com/windandkite/storyblok/blob/master/LICENSE)
 
 ## 🤝 Contributing
-We welcome contributions to the WindAndKite_Storyblok module! If you've found a bug, have a feature suggestion, or want to improve the documentation, please refer to our [Contributing Guide]() for details on how to get involved.
-
-
-© 2025 Wind And Kite. All rights reserved.
+We welcome contributions to the WindAndKite_Storyblok module! If you've found a bug, have a feature suggestion, or want to improve the documentation, please refer to our- [Contributing Guide](Contribution-Guide) for details on how to get involved.
