@@ -7,7 +7,7 @@ The StoryList block (WindAndKite\Storyblok\Block\StoryList) is specifically tail
 
 ## ⚙️ Configuration for Story Lists
 Before displaying Story Lists, ensure you have configured the following settings in your Magento Admin Panel under Stores > Configuration > WindAndKite > Storyblok > Story List Settings:
-- Enable Story Lists: Set to "Yes" to activate this feature. 
+- Enable Story Lists: Set to "Yes" to activate this feature.
 - Stories Per Page: Define the number of stories to display on each page of a listing. Leave empty to show all stories on a single page.
 
 ## 🏗️ Implementing a Story List in Your Theme
@@ -54,11 +54,11 @@ Example from module's default (storyblok_page_view_startpage.xml):
 ```
 
 Key points from this layout:
-- It uses referenceBlock name="storyblok.content" to place the story list within the main Storyblok page block. 
-- A new block, storyblok.list, is added, using WindAndKite\Storyblok\Block\StoryList. 
-  - It specifies template_dir="story/list". When the StoryList block is rendered, it will look for a template matching the content type of the current list story. For example, if your blog landing page has a content type article_landing_page, the module will seek WindAndKite_Storyblok::story/list/article_landing_page.phtml. 
-- Crucially, a child block storyblok.list.item is defined, using WindAndKite\Storyblok\Block\Story. 
-  - It specifies template_dir="story/item". When each individual story in the list is rendered, the Story block (used by storyblok.list.item) will look for a template matching that individual story's content type. For example, if your individual blog posts have a content type article, the module will seek WindAndKite_Storyblok::story/item/article.phtml.
+- It uses referenceBlock name="storyblok.content" to place the story list within the main Storyblok page block.
+- A new block, storyblok.list, is added, using WindAndKite\Storyblok\Block\StoryList.
+    - It specifies template_dir="story/list". When the StoryList block is rendered, it will look for a template matching the content type of the current list story. For example, if your blog landing page has a content type article_landing_page, the module will seek WindAndKite_Storyblok::story/list/article_landing_page.phtml.
+- Crucially, a child block storyblok.list.item is defined, using WindAndKite\Storyblok\Block\Story.
+    - It specifies template_dir="story/item". When each individual story in the list is rendered, the Story block (used by storyblok.list.item) will look for a template matching that individual story's content type. For example, if your individual blog posts have a content type article, the module will seek WindAndKite_Storyblok::story/item/article.phtml.
 
 2. **Main List Template (`story/list/[list_content_type].phtml`)**
 
@@ -133,9 +133,9 @@ _Note:_ The pagination example provided here is a basic, framework-agnostic impl
 
 **Key takeaways for `story/list/[list_content_type].phtml`:**
 - **`$block->getStories()`:** Returns a `Magento\Framework\Api\SearchResultsInterface` object, which contains an array of `StoryblokStory` objects (`getItems()`) and pagination information (`getSearchCriteria()`, `getTotalCount()`).
-- **`$block->getStats()`:** Returns a `Magento\Framework\Phrase` with pagination statistics (e.g., "Items 1 to 10 of 100 total"). 
-- **Looping Items:** The `foreach ($storyItems as $storyItem)` loop is used to iterate over each story to be displayed. 
-- **Rendering Individual Items:** Inside the loop, `$block->getChildBlock('storyblok.list.item')->setStory($storyItem)->toHtml()`; is essential. It retrieves the child block defined in the layout XML, passes the individual $storyItem to it, and renders its associated template (e.g., `story/item/article.phtml`). 
+- **`$block->getStats()`:** Returns a `Magento\Framework\Phrase` with pagination statistics (e.g., "Items 1 to 10 of 100 total").
+- **Looping Items:** The `foreach ($storyItems as $storyItem)` loop is used to iterate over each story to be displayed.
+- **Rendering Individual Items:** Inside the loop, `$block->getChildBlock('storyblok.list.item')->setStory($storyItem)->toHtml()`; is essential. It retrieves the child block defined in the layout XML, passes the individual $storyItem to it, and renders its associated template (e.g., `story/item/article.phtml`).
 - **Pagination:** The included example demonstrates basic pagination. `getStoryUrl($block->getStory(), ['_query' => ['p' => $pageNumber]])` is used to generate the URLs for pagination links.
 
 3. **Individual Item Template (`story/item/[item_content_type].phtml`)**
@@ -179,14 +179,14 @@ $thumbnailAlt = $rawThumbnailData['alt'] ?? $storyTitle . ' thumbnail';
 </div>
 ```
 **Key takeaways for `story/item/[item_content_type].phtml`:**
-- **`$block->getStory()`:** This is the `StoryblokStory` object for the current item being rendered in the loop. 
-- **Accessing Story Data:** You can access fields from the `StoryblokStory` object directly (e.g., `$story->getName()`, `$story->getFullSlug()`). 
+- **`$block->getStory()`:** This is the `StoryblokStory` object for the current item being rendered in the loop.
+- **Accessing Story Data:** You can access fields from the `StoryblokStory` object directly (e.g., `$story->getName()`, `$story->getFullSlug()`).
 - **Accessing Content Fields:** If your Storyblok Story content type has fields (e.g., `intro_text`, `thumbnail_image`), you access them via `$story->getContent()->getFieldName()`. Use the `Html` suffix for rich text/nested blocks, just as you would for component templates.
 - **`$block->getStoryUrl($story)`:** This helper method is crucial for generating correct Magento URLs for each story in the list.
 
 ## ➡️ What's Next
 This concludes the core documentation for setting up and rendering Storyblok content. You now have the knowledge to build rich, dynamic content experiences.
-- Troubleshooting
-  - Find solutions to common issues you might encounter.
-- Contributing
-  - Learn how you can contribute to the development of this module.
+- [Troubleshooting](Troubleshooting-Guide)
+    - Find solutions to common issues you might encounter.
+- [Contributing](Contribution-Guide)
+    - Learn how you can contribute to the development of this module.
