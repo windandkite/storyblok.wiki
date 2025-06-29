@@ -97,7 +97,9 @@ You can retrieve the `Asset` ViewModel via `$block->getAssetViewModel()`. This V
 
   For a comprehensive list of all possible image transformation options and their detailed usage, please refer to the [Official Storyblok Image Service Operations Documentation](https://www.storyblok.com/docs/api/image-service/operations/).
 
-### 3. Rich Text Fields and Nested Blocks (Rendered HTML)
+### 3.- Rich Text Fields and Nested Blocks (Rendered HTML)
+
+    > **Note:** Rich Text and Block content are automatically escaped by the module's rendering service, ensuring safe output in your templates.
 
 For Storyblok fields of type `Richtext` or fields containing nested `Bloks`, the module provides a powerful magic getter with the `Html` suffix. This method automatically processes the raw Storyblok JSON/array data for that field and renders it into a complete HTML string using the module's `FieldRenderer` service.
 
@@ -143,7 +145,7 @@ In some advanced scenarios, you might need to access the entire raw data structu
     $storyName = $storyData['name'];
     ?>
     ```
-  
+
 * **Accessing current Block (component) data (in `Block` context):**
     ```php
     <?php
@@ -158,7 +160,7 @@ In some advanced scenarios, you might need to access the entire raw data structu
 
 Now that you have a solid understanding of how to access Storyblok data, explore these related topics:
 
-* [**Working with the Storyblok Visual Editor**]()
+* [**Working with the Storyblok Visual Editor**](Working-With-Storyblok-Visual_editor)
     * Integrate your Magento theme with Storyblok's real-time visual editor for an enhanced content creation experience.
-* [**Displaying Story Lists**]()
+* [**Displaying Story Lists**](Displaying-Story-Lists)
     * Detailed instructions on how to use the `StoryList` block to create paginated content archives.
