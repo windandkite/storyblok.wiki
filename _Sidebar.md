@@ -13,7 +13,7 @@
 - [Content Routing](Content-Routing)
 - [Creating Custom Templates](Creating-Custom-Templates)
 - [Accessing Storyblok Data](Accessing-Storyblok-Data)
-- [Working with Visual Editor](Working-With-Storyblok-Visual_editor)
+- [Working with Visual Editor](Working-With-Storyblok-Visual-editor)
 - [Displaying Story Lists](Displaying-Story-Lists)
 
 ## Support
