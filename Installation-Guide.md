@@ -36,4 +36,4 @@ To confirm the module is enabled, run:
 php bin/magento module:status WindAndKite_Storyblok
 ```
 
-You should see `WindAndKite_Storyblok` listed as Enabled. If so, you're all set for the next step: Configuration!
+You should see `WindAndKite_Storyblok` listed as Enabled. If so, you're all set for the next step: [Configuration](Configuration-Guide)!
