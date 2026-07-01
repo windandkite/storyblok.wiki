@@ -23,7 +23,7 @@ When `FieldRenderer` parses an individual component, the sequence executes as fo
 ---
 
 ## 🧱 1. Creating a Custom Hydrator
-To build a custom interceptor, create a class within your custom module that implements `WindAndKite`Storyblok`Api`BlockHydratorInterface`.
+To build a custom interceptor, create a class within your custom module that implements \WindAndKite\Storyblok\Api\BlockHydratorInterface\.
 
 In this example, we will build a hydrator designed for a `hero_slider` component. This hydrator will dynamically assign an Alpine.js operational array and load a target layout handle required by Hyvä for specialized JavaScript caching:
 
@@ -82,7 +82,7 @@ Configure your layout injections inside your module's `etc/di.xml` file. The ent
         <arguments>
             <argument name="hydrators" xsi:type="array">
                 <item name="hero_slider" xsi:type="array">
-                    <item name="hyva_slider_asset_hydrator" xsi:type="object">MyCompany`StoryblokHyva`Model`Hydrator`HeroSliderHydrator</item>
+                    <item name="hyva_slider_asset_hydrator" xsi:type="object">MyCompany\StoryblokHyva\Model\Hydrator\HeroSliderHydrator</item>
                 </item>
             </argument>
         </arguments>
